@@ -96,7 +96,10 @@ Find the line where the mthumb option is set in the EXTRA_CFLAGS variable. You w
   
 The above lines set the mthumb option only when the architecture is armeabi or armeabi-v7a.
   
-Make Video Libs
+Go into source folder  
+`cd /CSipSimple-2470/CSipSimple` 
+   
+Make Video Libs  
 `make VideoLibs`   
   
 You should see the following if everything was done correctly   
