@@ -34,7 +34,7 @@ The following is screenshot for installing subversion
   
  <img src="https://github.com/simonyang81/QDMobile-android/raw/master/screenshots/screenshot_subversion.png" width="500px" />  
   
-#### Clone Code & Make
+#### Clone Code
 `git clone https://github.com/simonyang81/CSipSimple-2470`  
   
 * ActionBarSherlock: is a backward compatible way to use Fragments and Action Bar pattern of android newer versions
